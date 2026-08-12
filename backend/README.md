@@ -45,7 +45,7 @@ backend/
 ```
 
 ## Estado de Módulos Funcionales (Backend)
-- **Módulo 0**: Autenticación, Roles y Administración ( transversal ) ── 🟡 *En desarrollo*
+- **Módulo 0**: Autenticación, Roles y Administración ( transversal ) ── 🟡 *En desarrollo (Base y Autenticación JWT implementadas)*
 - **Módulo 1**: Gestión de Canasta y Base de Datos Jerárquica ── 🔴 *Pendiente*
 - **Módulo 2**: Logística y Asignación de Salidas a Campo ── 🔴 *Pendiente*
 - **Módulo 3**: Relevamiento de Campo (App Offline) ── 🔴 *Pendiente*

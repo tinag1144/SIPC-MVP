@@ -1,4 +1,6 @@
 from fastapi import FastAPI
+from app.core.config import settings
+from app.routers import auth
 
 app = FastAPI(
     title="SIPC-Formosa API",
@@ -6,6 +8,10 @@ app = FastAPI(
     version="0.1.0",
 )
 
+# Endpoint público para monitoreo de salud
 @app.get("/health", tags=["Health Check"])
 def health_check():
     return {"status": "ok"}
+
+# Inclusión del router de autenticación bajo el prefijo global /api/v1
+app.include_router(auth.router, prefix=settings.API_V1_STR)
