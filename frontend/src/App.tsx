@@ -1,16 +1,14 @@
-//import { useState } from 'react'
+import {BrowserRouter } from "react-router-dom"
+import {AppRouter} from "./router/AppRouter.tsx"
 
-import './App.css'
-
-function App() {
+export function App() {
 
   return (
     <>
-      <div>
-        SIPC Formosa
-      </div>
+      <BrowserRouter>
+        <AppRouter />
+      </BrowserRouter>
     </>
   )
 }
 
-export {App}
